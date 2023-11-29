@@ -41,3 +41,6 @@ VOor een groot deel heb ik alle feedback kunnen verwerken in deze sprint (sprint
 
 DLC:
 [DLC](https://github.com/Tindyy/look-and-feel-corporate-identity/wiki/DLC)
+
+Code Conventies:
+[CodeConv](https://github.com/Tindyy/look-and-feel-corporate-identity/wiki/The-Build)
