@@ -39,22 +39,22 @@ Hoe heb ik dit aangepakt? + bewijslast
 ***
 VOor een groot deel heb ik alle feedback kunnen verwerken in deze sprint (sprint 4) en ik zal hier bewijslast plaatsen waarin staat aangegeven/uitgelegd hoe ik dit heb toegepast in deze sprint.
 
-DLC:
+DLC: (1)
 [DLC](https://github.com/Tindyy/look-and-feel-corporate-identity/wiki/DLC)
 
-Code Conventies:
+Code Conventies: (2)
 [CodeConv](https://github.com/Tindyy/look-and-feel-corporate-identity/wiki/The-Build)
 
-Issues:
+Issues: (3&4)
 [Issues](https://github.com/Tindyy/look-and-feel-corporate-identity/wiki/Integrate)
 
-WCAG Audit:
+WCAG Audit: (5)
 [Feedback](https://github.com/Tindyy/all-human-wcag-audit/wiki/1.3.2)
 
-Vergelijking van werk:
+Vergelijking van werk: (6)
 [WCAG audit](https://github.com/Tindyy/all-human-wcag-audit/wiki/1.3.2#vergelijken)
 
-fundamentele principes:
+fundamentele principes:(8)
 [Fundamentele principes](https://github.com/Tindyy/look-and-feel-corporate-identity/wiki/Testing#belangrijk)
 
 Voor meer informatie:
