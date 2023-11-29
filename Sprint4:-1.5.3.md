@@ -57,5 +57,9 @@ Vergelijking van werk: (6)
 fundamentele principes:(8)
 [Fundamentele principes](https://github.com/Tindyy/look-and-feel-corporate-identity/wiki/Testing#belangrijk)
 
+Voor (8) Wilde ik de review van deze sprint gebruiken maar die is morgen (30-11) en dus wil ik die van de vorige sprint gebruiken. Hierin heb ik ook alvast mijn volgende stap aangegeven.
+
+[Sprint 3: Review with the client](https://github.com/Tindyy/all-human-accessible-website-CM/wiki/Review-with-the-client)
+
 Voor meer informatie:
 [ look-and-feel-corporate-identity-wiki](https://github.com/Tindyy/look-and-feel-corporate-identity/wiki)
