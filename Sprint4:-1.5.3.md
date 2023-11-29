@@ -50,3 +50,9 @@ Issues:
 
 WCAG Audit:
 [Feedback](https://github.com/Tindyy/all-human-wcag-audit/wiki/1.3.2)
+
+Vergelijking van werk:
+[WCAG audit](https://github.com/Tindyy/all-human-wcag-audit/wiki/1.3.2#vergelijken)
+
+Voor meer informatie:
+[ look-and-feel-corporate-identity-wiki](https://github.com/Tindyy/look-and-feel-corporate-identity/wiki)
