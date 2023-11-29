@@ -16,3 +16,25 @@ Tips:
 * Probeer ook als je wat mist bijvoorbeeld een debrief te maken
 * Gebruik de aankomende sprints om bewijslast te verzamelen
 
+"Specifieke" Feedback
+
+***
+
+verbeterpunten:
+
+1.  Kun je vertellen wat de DLC is en hoe je deze gebruikt?
+2.  Kan je een conventie of principe noemen die je gebruikt in de les?
+
+3.  Op welke manier kan jij aantonen dat je verantwoording hebt genomen voor je eigen resultaten?
+4.  Heb je daar een voorbeeld van? ( Als je issues krijgt wat doe je daar dan mee? Hoe kun je hier beter in worden?)
+
+5.  Heb je jouw WCAG audit gepresenteerd en hoe ging dat?
+6.  Als je jouw documentatie vergelijkt met die van andere studenten, wat vind jij daar van? Wat valt je op?
+7.  Hoe ging de debriefing bij de opdrachtgever? Wat heb je na de debrief gedaan? En wat deed je daarna?
+8.  Welke fundamentele principes gebruik jij voor het web? 
+
+## Antwoord
+Hoe heb ik dit aangepakt? + bewijslast
+
+***
+
