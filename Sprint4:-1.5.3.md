@@ -47,3 +47,6 @@ Code Conventies:
 
 Issues:
 [Issues](https://github.com/Tindyy/look-and-feel-corporate-identity/wiki/Integrate)
+
+WCAG Audit:
+[Feedback](https://github.com/Tindyy/all-human-wcag-audit/wiki/1.3.2)
