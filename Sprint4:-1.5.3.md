@@ -37,4 +37,7 @@ verbeterpunten:
 Hoe heb ik dit aangepakt? + bewijslast
 
 ***
+VOor een groot deel heb ik alle feedback kunnen verwerken in deze sprint (sprint 4) en ik zal hier bewijslast plaatsen waarin staat aangegeven/uitgelegd hoe ik dit heb toegepast in deze sprint.
 
+DLC:
+[DLC](https://github.com/Tindyy/look-and-feel-corporate-identity/wiki/DLC)
