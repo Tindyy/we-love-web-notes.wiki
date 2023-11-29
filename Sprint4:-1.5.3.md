@@ -44,3 +44,6 @@ DLC:
 
 Code Conventies:
 [CodeConv](https://github.com/Tindyy/look-and-feel-corporate-identity/wiki/The-Build)
+
+Issues:
+[Issues](https://github.com/Tindyy/look-and-feel-corporate-identity/wiki/Integrate)
