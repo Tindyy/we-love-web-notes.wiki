@@ -1,0 +1,6 @@
+sources: https:
+* //endjin.com/blog/2023/01/design-apis-for-accessibility
+* https://www.linkedin.com/advice/0/what-best-ways-make-back-end-interfaces-apis-accessible-78klc
+* https://www.linkedin.com/advice/1/how-can-you-ensure-your-api-tests-comply-accessibility-ybpre
+
+Ontwikkelaars erkennen steeds meer het belang van toegankelijkheid bij het ontwerpen van applicaties, en breiden deze bewustwording uit naar API- en schemadesign. Ondanks overvloedige richtlijnen voor API-ontwerp voor beveiliging en documentatie, blijft toegankelijkheid vaak verwaarloosd. Dit artikel belicht twee cruciale aspecten: woordscheiders en afkortingen. Effectief gebruik van woordscheiders (zoals underscores of streepjes) verbetert de compatibiliteit met schermlezers, terwijl het vermijden van dubbelzinnige afkortingen begrip bevordert, met name voor ondersteunende technologieën. Het opnemen van dergelijke praktijken bevordert niet alleen inclusiviteit, maar helpt ook bij codegeneratie en onderhoud. Bovendien benadrukt het de noodzaak om bij API-tests te voldoen aan toegankelijkheidsnormen om inclusiviteit voor alle gebruikers te waarborgen.
