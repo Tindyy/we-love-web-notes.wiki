@@ -10,3 +10,7 @@ He started freelancing in 2018 and working with agencies products and start-ups 
 Using the following; JS, CSS, WebGL, processing, Unity, GenAI, and LLM he builds amazing websites and incorporates the most amazing visuals using animations and interactions. 
 
 ### HOW CAN ANIMATIONS TELL A STORY?
+
+Animation is a way to create anticipation and surprise the user. Animations and interactions keeps the users attention on the website and motivates the user to take a further look. 
+But not only u use animations and interactions for user engagement but u could also use it to solve design- or technical challenges.
+
