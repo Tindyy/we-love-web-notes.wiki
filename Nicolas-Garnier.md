@@ -1,4 +1,3 @@
-# NICOLAS GARNIER
 
 Independent creative developer.
 
