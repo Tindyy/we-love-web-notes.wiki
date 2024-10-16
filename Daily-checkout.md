@@ -1,6 +1,6 @@
 ### 16-10-2024
 
-Today i've learned about accessibility.
+Today i've learned about accessibility, different ways to make accordions -> <HTML, CSS and JS/>  And :target
 
 > funtions for links
 
