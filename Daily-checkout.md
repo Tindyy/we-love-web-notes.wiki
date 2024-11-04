@@ -14,4 +14,5 @@ Today i've learned about accessibility, different ways to make accordions -> <HT
 
 ### 23-10-2024
 > learned different keyboard shortcuts.
+
 > #nomouse
