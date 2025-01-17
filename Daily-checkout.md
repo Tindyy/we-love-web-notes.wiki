@@ -23,3 +23,6 @@ Today i've learned about accessibility, different ways to make accordions -> <HT
 > dave bitter and ai
 
 > ai cool
+
+groeps gesprekken vb: transcriptie in teams.
+spacial speech recognition: not yet tho but camera's could be helpfull.
