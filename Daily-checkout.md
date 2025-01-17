@@ -16,3 +16,9 @@ Today i've learned about accessibility, different ways to make accordions -> <HT
 > learned different keyboard shortcuts.
 
 > #nomouse
+
+
+### 17-01-2025
+
+> dave bitter and ai
+> ai cool
