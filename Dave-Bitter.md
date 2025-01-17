@@ -1,6 +1,6 @@
 ### The rise of ai powered interface
 
-_~'for seven years i've been waiting on a co0l use case for voice ui on the web.'_
+_~'for seven years i've been waiting on a cool use case for voice ui on the web.'_
 
 [demo 1](https://presi-parrot.davebitter.com/)
 
