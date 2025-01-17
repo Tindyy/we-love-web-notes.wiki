@@ -1,6 +1,6 @@
 ### The rise of ai powered interface
 
-_~'for seven years i've been waiting on a co0l use case for voice ui on the web.'~_
+_~'for seven years i've been waiting on a co0l use case for voice ui on the web.'_
 
 [demo 1](https://presi-parrot.davebitter.com/)
 
@@ -53,6 +53,15 @@ aiva.davebitter.com/talk
 'when in doubt more ai'
 
 [ElevenLabs](https://elevenlabs.io/) for ai speech synthesis. 
+
+
+latency destroys the illusion, 
+fetch all audio date-> play all audio date
+
+using visualisation/ux adds to the illusion. could mask a bit of latency but mothing breaks the illusion more than a high latency.
+
+~look back at ur old work because it can be usefull.~
+
 
 
 
