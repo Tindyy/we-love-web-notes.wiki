@@ -67,5 +67,8 @@ using visualisation/ux adds to the illusion. could mask a bit of latency but mot
 
 
 
+https://www.linkedin.com/in/davebitter/
 
+davebitter.com
+techhub.iodigital.com
 
