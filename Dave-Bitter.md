@@ -67,8 +67,9 @@ using visualisation/ux adds to the illusion. could mask a bit of latency but mot
 
 
 
-https://www.linkedin.com/in/davebitter/
+[LinkdIn](https://www.linkedin.com/in/davebitter/)
 
-davebitter.com
-techhub.iodigital.com
+[Davebitter.com](https://www.davebitter.com/)
+
+[TechHubIO](https://techhub.iodigital.com/)
 
