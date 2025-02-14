@@ -20,6 +20,10 @@ tools bouwen om eigen werk makkelijker te maken. css frameworks, gridbuilder, ch
 designen in sketch -> 2015 want frames handiger en logischer werken dan photoshop.
  
 board in browser? -> polypane -> ongestelde button🩸
+horen over behoeftes van anderen en dat integreren in polypane.
+
+polypane voorbereiden op business, overeenkomsten sluiten, applicatie testen, maken van marketing site etc. hard werken om mensen te overtuigen te betalen. veel kopies, om goedkoper te verbouwen maar snel genoeg gaven velen het op.
+iedere maand nieuwe versie met nieuwe feautures zoals darkmode, nieuwe layout, etc. door ontvangen van feedback en kennen van anderen hun needs. debug tools, toegankeljkheid heel belangrijk, en testen. 
  
 
 
