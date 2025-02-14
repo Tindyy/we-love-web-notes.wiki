@@ -8,13 +8,13 @@ Kilian Valkhof is the creator of Polypane, a browser specifically designed for d
 
 ### Early Web Development
 
-First website created at age 11 using FrontPage (Microsoft's WYSIWYG editor).
+* First website created at age 11 using FrontPage (Microsoft's WYSIWYG editor).
 
-Realized that what you see in FrontPage is not always what appears in different browsers.
+* Realized that what you see in FrontPage is not always what appears in different browsers.
 
-Learned HTML to manually fix inconsistencies.
+* Learned HTML to manually fix inconsistencies.
 
-Monetized websites using banner ads, though today, significantly more clicks are needed to generate revenue.
+* Monetized websites using banner ads, though today, significantly more clicks are needed to generate revenue.
 
 ### Power Catalog:
 
@@ -75,6 +75,14 @@ Switched to Sketch in 2015, as frames offered a more structured and logical appr
 * Electron serves as the foundation for Polypane.
 
 What is Electron? (To be expanded with more technical details.)
+
+## Communication
+
+* react state
+* Inter-process communication
+* message bus
+* message Ports
+* chrome dev tools protocol
 
 ## Conclusion
 
