@@ -1,5 +1,7 @@
 [Cassie Evans ](https://www.cassie.codes/)
 
+[GSAP demo](https://gsap.com/community/forums/topic/9002-read-this-first-how-to-create-a-codepen-demo/)
+
 ## Beyond Tweening
 
 [GSAP](https://gsap.com/) is an animation library built for the web. 
