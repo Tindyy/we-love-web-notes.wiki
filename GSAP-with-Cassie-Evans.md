@@ -32,21 +32,13 @@ eases are the most important bit of animation.
 matchMedia(): gsaps version of mediaqueries in css
 
 `let mm = gsap.matchmedia(),
-
 breakpoint = x;
-
 // set up any number of arbitrarily-named conditions
-
 // the function below will be called when any of them match
-
 mm.add(
-
 {
-
 isDesktop:('min-width: {$breakpoint}px')
-
 isMobile:('min-width: {$breakpoint-1}px')
-
 }`
 
 ## Control
