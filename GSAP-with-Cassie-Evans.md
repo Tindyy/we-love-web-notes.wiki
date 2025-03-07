@@ -1,3 +1,5 @@
+[Cassie Evans ](https://www.cassie.codes/)
+
 ## Beyond Tweening
 
 [GSAP](https://gsap.com/) is an animation library built for the web. 
